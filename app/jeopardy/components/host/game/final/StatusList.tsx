@@ -18,7 +18,7 @@ export default function StatusList({
           key={uid}
           className={`rounded-lg px-4 py-2 text-lg ${done(uid) ? "bg-emerald-600 text-white" : "bg-blue-800 text-blue-200"}`}
         >
-          {game.players?.[uid]?.name} {done(uid) ? `· ${doneLabel} ✓` : "· waiting"}
+          {game.players?.[uid]?.name} {done(uid) ? `· ${doneLabel} ✅` : "· waiting"}
         </li>
       ))}
     </ul>

@@ -47,7 +47,7 @@ export default function FinalAnswerForm({
           e.preventDefault();
           if (!answer.trim()) return;
           setError(null);
-          submitFinalAnswer(code, uid, answer.trim()).catch(() => setError("Too late — that wasn't accepted."));
+          submitFinalAnswer(code, uid, answer.trim()).catch(() => setError("Too late - answer not accepted."));
         }}
       >
         <input

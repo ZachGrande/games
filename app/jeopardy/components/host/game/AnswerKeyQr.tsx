@@ -13,8 +13,8 @@ export default function AnswerKeyQr() {
         <QRCodeSVG value={keyUrl} size={96} />
       </div>
       <p className="text-sm text-blue-100">
-        <span className="font-semibold text-white">Answer key on your phone:</span> scan this while signed in to the
-        same Google account to see the current response privately. Only you can open it.
+        <span className="font-semibold text-white">Answer key:</span> scan from the same Google
+        account to see the current response.
       </p>
     </section>
   );

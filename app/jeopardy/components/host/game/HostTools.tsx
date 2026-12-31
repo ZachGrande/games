@@ -25,7 +25,7 @@ export default function HostTools({ onClose }: { onClose: () => void }) {
         <div className="flex items-center justify-between">
           <h2 className="text-2xl font-bold">Host tools</h2>
           <button type="button" onClick={onClose} className="text-blue-300 hover:text-white">
-            Close ✕
+            Close ✖️
           </button>
         </div>
 
