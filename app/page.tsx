@@ -4,22 +4,22 @@ const games = [
   {
     href: "/bigfoot-runner",
     title: "Bigfoot Runner",
-    description: "Dash through the forest as the legend himself.",
+    description: "Run through the woods as Bigfoot.",
   },
   {
     href: "/match-two",
     title: "Match Two",
-    description: "Flip the cards and find every pair.",
+    description: "Flip cards and find every pair.",
   },
   {
     href: "/twenty-forty-eight",
     title: "2048",
-    description: "Slide the tiles and merge your way to 2048.",
+    description: "Slide tiles to reach 2048.",
   },
   {
     href: "/jeopardy",
     title: "Jeopardy!",
-    description: "Host a live trivia game; friends buzz in from their phones.",
+    description: "Create, host, and join Jeopardy! games.",
   },
 ];
 
