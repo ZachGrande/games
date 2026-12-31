@@ -40,7 +40,7 @@ export default function Scoreboard({
             <span className="flex items-center gap-1.5 text-sm font-medium text-white">
               <PresenceDot connected={p.connected !== false} />
               {p.name}
-              {hasControl && <span aria-label="has control">★</span>}
+              {hasControl && <span aria-label="has control">⭐</span>}
             </span>
             <span className={`text-xl font-bold ${p.score < 0 ? "text-red-400" : "text-amber-300"}`}>
               {formatMoney(p.score)}

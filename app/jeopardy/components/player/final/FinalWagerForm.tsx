@@ -33,7 +33,7 @@ export default function FinalWagerForm({
           e.preventDefault();
           if (amount === null) return;
           setError(null);
-          submitFinalWager(code, uid, amount).catch(() => setError("Too late — that wasn't accepted."));
+          submitFinalWager(code, uid, amount).catch(() => setError("Too late - answer not accepted."));
         }}
       >
         <label htmlFor="final-wager" className="text-blue-100">
